@@ -25,7 +25,7 @@
     "eslint-plugin-mdx": "^1.17.1"
   },
   "scripts": {
-    "build": "build-storybook",
+    "build": "node init && build-storybook",
     "clean": "rimraf storybook-static node_modules",
     "develop": "start-storybook -p 6006",
     "lint": "eslint --ext .mdx ."

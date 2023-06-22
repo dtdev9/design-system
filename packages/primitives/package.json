@@ -13,8 +13,8 @@
   "scripts": {
     "develop": "vite build --watch",
     "prebuild": "rimraf dist",
-    "build": "yarn build:prod",
-    "build:prod": "vite build",
+    "build": "node init && yarn build:prod",
+    "build:prod": "node init && vite build",
     "clean": "rimraf dist node_modules",
     "lint": "eslint . --ext .js,.jsx,.tsx,.ts",
     "format": "yarn lint --fix",
