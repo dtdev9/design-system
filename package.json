@@ -12,7 +12,7 @@
   "scripts": {
     "bootstrap": "lerna bootstrap",
     "develop": "lerna run develop --stream",
-    "build": "lerna run build",
+    "build": "node init && lerna run build",
     "clean": "lerna run clean && rm -rf node_modules",
     "format": "lerna run format",
     "lint": "lerna run lint",

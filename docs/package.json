@@ -24,7 +24,7 @@
     "eslint-plugin-mdx": "^1.17.0"
   },
   "scripts": {
-    "build": "build-storybook",
+    "build": "node init && build-storybook",
     "clean": "rm -rf storybook-static node_modules",
     "develop": "start-storybook -p 6006",
     "lint": "eslint --ext .mdx ."
